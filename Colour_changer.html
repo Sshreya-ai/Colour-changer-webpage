@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Color Changer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+            transition: background-color 0.5s;
+        }
+        h1 {
+            color: #333;
+        }
+        button {
+            padding: 15px 30px;
+            margin: 10px;
+            font-size: 16px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            color: white;
+        }
+        #red { background-color: #e74c3c; }
+        #blue { background-color: #3498db; }
+        #green { background-color: #2ecc71; }
+        #yellow { background-color: #f1c40f; color: #333; }
+    </style>
+</head>
+<body>
+    <h1>Click a button to change background color</h1>
+    <button id="red">Red</button>
+    <button id="blue">Blue</button>
+    <button id="green">Green</button>
+    <button id="yellow">Yellow</button>
+
+    <script>
+        document.getElementById('red').onclick = () => document.body.style.backgroundColor = '#e74c3c';
+        document.getElementById('blue').onclick = () => document.body.style.backgroundColor = '#3498db';
+        document.getElementById('green').onclick = () => document.body.style.backgroundColor = '#2ecc71';
+        document.getElementById('yellow').onclick = () => document.body.style.backgroundColor = '#f1c40f';
+    </script>
+</body>
+</html>
